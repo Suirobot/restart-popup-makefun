@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "Restart required: we waited all morning, then picked your screen-share, "
-    "40 tabs, and an unsaved invoice. Pick 'Later' and we'll return at a "
-    "worse moment. [Now] [Later]"
+    "Restart required: we waited through six quiet hours for 'Share screen,' "
+    "40 tabs, and an unsaved invoice. Pick 'Later' and we'll find something "
+    "worse. [Now] [Later]"
 )
 
 
